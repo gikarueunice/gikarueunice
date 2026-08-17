@@ -19,7 +19,7 @@ Currently pursuing my Bachelor of Science in Computer Science at Kirinyaga Unive
 ```
 Frontend: HTML5, CSS, JavaScript
 Backend: Node.js, Express.js
-Programming: Java, C, C++,C#
+Programming: Java, C, C++,C#,.Net
 Tools: Git, GitHub
 ```
 
